@@ -1,0 +1,14 @@
+---
+layout: default
+title: Blog
+permalink: /blog/
+---
+<h1>Blog</h1>
+<p>Notes on Kubernetes, Linux and DevOps.</p>
+
+{% assign tech = site.posts | where_exp: "p", "p.categories contains 'tech'" %}
+{% if tech.size > 0 %}
+{% include post-list.html posts=tech %}
+<h2>Published elsewhere</h2>
+{% endif %}
+{% include article-list.html articles=site.data.articles limit=100 %}

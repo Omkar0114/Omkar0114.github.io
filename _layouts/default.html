@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  {% seo %}
+  {% feed_meta %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/life/' | relative_url }}"{% if page.url == '/life/' %} aria-current="page"{% endif %}>Life</a>
+      <button id="theme" type="button" aria-label="Switch between light and dark">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    {{ content }}
+  </main>
+  <footer class="wrap">
+    {% if site.email and site.email != "" %}<a href="mailto:{{ site.email }}">Email</a>{% endif %}
+    {% if site.github %}<a href="https://github.com/{{ site.github }}">GitHub</a>{% endif %}
+    {% if site.linkedin %}<a href="https://www.linkedin.com/in/{{ site.linkedin }}/">LinkedIn</a>{% endif %}
+    {% if site.x_username %}<a href="https://x.com/{{ site.x_username }}">X</a>{% endif %}
+    <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+  </footer>
+  <script>
+    document.getElementById("theme").addEventListener("click", function () {
+      var el = document.documentElement;
+      var now = el.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      var next = now === "dark" ? "light" : "dark";
+      el.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

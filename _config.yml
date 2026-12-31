@@ -1,0 +1,27 @@
+title: Omkar Kulkarni
+description: Omkar Kulkarni writes about Kubernetes, Linux and life from Satara, India.
+url: https://omkar0114.github.io
+baseurl: ""
+lang: en
+timezone: Asia/Kolkata
+
+author:
+  name: Omkar Kulkarni
+
+# Footer links. Leave a value empty to hide that link.
+email: ""
+github: Omkar0114
+linkedin: omkar-kulkarni-a3b213207
+x_username: Omkarstwts
+
+permalink: /writing/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

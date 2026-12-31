@@ -1,94 +1,22 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome to My Blogs!</title>
-  <style>
-    body {
-      /* background-color: rgb(248, 244, 244);
-      color: rgb(20, 20, 20); */
-      background-image: url(https://img.freepik.com/free-vector/digital-grid-technology-background-vector-white-tone_53876-110880.jpg?w=900&t=st=1695293831~exp=1695294431~hmac=a8af0f81f53f468113ab2da6e00e67ff751858d69d75b084a545c2fc9a7bfc6f);
-      background-size: cover;
-      background-position: center;
-    }
+---
+layout: default
+title: About
+---
+<h1>Hi, I'm Omkar.</h1>
 
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-    }
+<p>I studied AI and data science for my bachelor's, followed by a postgraduate diploma in machine learning and AI from IIIT Bangalore. Along the way I got interested in <a href="https://kubernetes.io/">Kubernetes</a>, Linux and open source, and that's the direction I took. I live in Satara, Maharashtra.</p>
 
-    .header {
-      text-align: center;
-      padding: 20px;
-    }
+<p>Most of my work sits between infrastructure and quality: testing and releasing a Kubernetes product, automating the checks that used to be manual, and building environments other engineers can use. I've also earned the Certified Kubernetes Administrator (CKA) certification.</p>
 
-    .main {
-      padding: 20px;
-    }
+<p>I like learning in public, so I write about what I work with: Kubernetes, Linux and the tools around them.</p>
 
-    .footer {
-      color: black;
-      text-align: center;
-      padding: 20px;
-    }
+<h2>Now</h2>
+<p class="meta">Updated December 2026</p>
+<p>I joined a startup called <a href="https://www.perfectscale.io/">PerfectScale by DoiT</a> while I was still studying, and I work on Kubernetes, infrastructure and software quality there.</p>
 
-    .header h1 {
-      font-size: 40px;
-      font-weight: bold;
-    }
+<h2>Outside of work</h2>
+<p>I play a few instruments in my free time, including piano, tabla and guitar. I also like driving, reading and taking photos now and then. Some of that ends up in <a href="{{ '/life/' | relative_url }}">Life</a>.</p>
 
-    .main ul {
-      list-style: none;
-      padding: 0;
-    }
-
-    .main li {
-      margin-bottom: 15px;
-      font-size: 50px;
-    }
-
-    .main a {
-      color: white;
-      text-decoration: none;
-      font-size: 20px;
-    }
-
-    .main a:hover {
-      text-decoration: underline;
-    }
-
-    .footer p {
-      font-size: 12px;
-    }
-
-    a {
-        font-size: 20px;
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <header>
-      <h1>Welcome to My Blogs!</h1>
-    </header>
-
-    <main>
-      <ul>
-        <li><a href="https://www.perfectscale.io/blog/crashloopbackoff-kubernetes">kubernetes-crashloopbackoff-an-ultimate-guide</a></li>
-        <li><a href="https://news.everythingdevops.dev/p/linux-text-processing-commands">Linux Text Processing Commands</a></li>
-        <li><a href="https://news.everythingdevops.dev/p/backup-kubernetes-etcd-data">Kubernetes etcd data backup & restore</a></li>
-        <li><a href="https://omkark.hashnode.dev/understanding-static-pods-in-kubernetes-a-deep-dive">Understanding static pods in kubernetes a deep dive</a></li>
-        <li><a href="https://omkark.hashnode.dev/lets-talk-about-minikube-your-path-to-local-kubernetes-development">Let's talk about minikube - your path to local kubernetes development</a></li>
-        <li><a href="https://omkark.hashnode.dev/an-introduction-to-kubernetes-pods">Introduction to Kubernetes Pods</a></li>
-        <li><a href="https://omkark.hashnode.dev/architecture-of-kubernetes">Architecture of Kubernetes</a></li>
-        <li><a href="https://omkark.hashnode.dev/getting-started-with-git">Getting Started With Git</a></li>
-      </ul>
-    </main>
-
-    <footer>
-      <p>Copyright &copy; 2023 Omkar Kulkarni</p>
-    </footer>
-  </div>
-</body>
-</html>
+<h2>Selected writing</h2>
+{% include article-list.html articles=site.data.articles limit=3 %}
+<p><a href="{{ '/blog/' | relative_url }}">Everything I've written</a></p>

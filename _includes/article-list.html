@@ -1,0 +1,5 @@
+<ul class="list">
+{% for a in include.articles limit: include.limit %}
+  <li><a href="{{ a.url }}">{{ a.title }}</a><span class="meta">{{ a.site }}{% if a.date %}, <time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: "%b %Y" }}</time>{% endif %}</span></li>
+{% endfor %}
+</ul>

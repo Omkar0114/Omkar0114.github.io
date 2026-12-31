@@ -1,0 +1,34 @@
+# Articles published on other sites. Newest first.
+# date is optional (YYYY-MM-DD); entries without one simply show no date.
+- title: "Kubernetes CrashLoopBackOff: An Ultimate Guide"
+  url: https://www.perfectscale.io/blog/crashloopbackoff-kubernetes
+  site: PerfectScale
+  date: 2024-04-10
+- title: "Master Linux Text Processing Commands"
+  url: https://news.everythingdevops.dev/p/linux-text-processing-commands
+  site: Everything DevOps
+  date: 2023-10-26
+- title: "Taking a Backup of Your Kubernetes etcd Data"
+  url: https://news.everythingdevops.dev/p/backup-kubernetes-etcd-data
+  site: Everything DevOps
+  date: 2023-09-26
+- title: "Understanding Static Pods in Kubernetes: A Deep Dive"
+  url: https://omkark.hashnode.dev/understanding-static-pods-in-kubernetes-a-deep-dive
+  site: Hashnode
+  date: 2023-06-19
+- title: "Let's Talk About Minikube: Your Path to Local Kubernetes Development"
+  url: https://omkark.hashnode.dev/lets-talk-about-minikube-your-path-to-local-kubernetes-development
+  site: Hashnode
+  date: 2023-06-08
+- title: "An Introduction to Kubernetes Pods"
+  url: https://omkark.hashnode.dev/an-introduction-to-kubernetes-pods
+  site: Hashnode
+  date: 2023-02-12
+- title: "Architecture of Kubernetes"
+  url: https://omkark.hashnode.dev/architecture-of-kubernetes
+  site: Hashnode
+  date: 2023-02-12
+- title: "Getting Started With Git"
+  url: https://omkark.hashnode.dev/getting-started-with-git
+  site: Hashnode
+  date: 2022-04-15
